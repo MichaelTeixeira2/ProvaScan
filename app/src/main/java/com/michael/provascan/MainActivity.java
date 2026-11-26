@@ -17,6 +17,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_main);
+
         Button botaoNovaProva = findViewById(R.id.botaoNovaProva);
 
         botaoNovaProva.setOnClickListener(v -> {Intent intent = new Intent(MainActivity.this,
